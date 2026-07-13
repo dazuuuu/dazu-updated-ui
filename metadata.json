@@ -1,0 +1,6 @@
+{
+  "name": "Dazu Hub Institute",
+  "description": "Modern educational landing page for the Dazu Hub Tech Skills Institute, offering trending technology courses, hands-on projects, and flexible tech training.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
